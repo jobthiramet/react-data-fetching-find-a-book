@@ -2,3 +2,8 @@
   font-size: x-large;
   margin-left: 20px;
 }
+
+.error {
+  color: #b00020;
+  font-size: 1rem;
+}
